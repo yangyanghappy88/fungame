@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Chess Snake Game</title>
+<style>
+    body {
+        background: #2E2E2E;
+        color: #E0E0E0;
+        font-family: Arial, sans-serif;
+        text-align: center;
+        margin-top: 20px;
+    }
+    #gameCanvas {
+        background: #2E2E2E;
+        display: none;
+        margin: 20px auto;
+        border: 3px solid white;
+    }
+    #scoreDisplay {
+        font-size: 22px;
+        display: none;
+    }
+    #startScreen {
+        margin-top: 40px;
+    }
+    input {
+        padding: 8px;
+        font-size: 18px;
+    }
+    button {
+        padding: 10px 20px;
+        font-size: 18px;
+        cursor: pointer;
+        margin-top: 10px;
+    }
+</style>
+</head>
+<body>
+
+<h1>Chess Snake Game</h1>
+
+<!-- start -->
+<div id="startScreen">
+    <form id="startForm">
+        <label>Type your username to start the game:</label><br><br>
+        <input type="text" id="usernameInput" required><br><br>
+        <button type="submit">Begin</button>
+    </form>
+</div>
+
+<!-- score -->
+<div id="scoreDisplay">Score: 0</div>
+
+<!-- canvas -->
+<canvas id="gameCanvas" width="480" height="480"></canvas>
+
+<script src="script.js"></script>
+</body>
+</html>
